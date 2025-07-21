@@ -10,14 +10,14 @@ export default function Informacoes() {
                 paragrafo={"O café não é uma simples bebida que foi preparada por alguém. O café é momento e nós mostraremos isso. Frases como “Que tal tomarmos um café?” ou até então “Vamos fazer um café?” são demonstrações de que um dos momentos que mais reforçam os laços para com o próximo está finalmente por acontecer. Fraco ou forte? Com ou sem açúcar? Você deseja açúcar ou adoçante? Estas são frases que ouvimos em vários lugares. Em quase todos os locais onde há pessoas há também café. Parecemos intrínsecos ao café. Aqui na Manhattan serviremos para você com muito carinho o nosso querido e amado Amaro's Coffe diretamente do nosso cafezal em Minas Gerais. Para todos nós, café é coisa séria e merece todo o cuidado."}
             />
 
-            <ContainerFrase frase={"Um bom café é motivo de alegria!"} />
+            <ContainerFrase frase={"Um bom café é motivo de alegria!"} ordem={"1"} />
 
             <ContainerTexto
                 titulo={"O QUE É O CAFÉ MANHATTAN?"}
                 paragrafo={"Segundo a Metodologia de Avaliação Sensorial da SCA (Specialty Coffee Association), usada no mundo todo, um café especial é todo aquele que atinge, no mínimo, 80 pontos na escala de pontuação da metodologia (que vai até 100). O Café Manhattan destaca-se nos atributos fragrância, corpo, harmonia, doçura e sabor, nesse caso, possuindo sabores e aromas que podem ser frutados, herbais, doces como caramelo e chocolate. Podemos fazer uma analogia com o vinho, pois o café Manhattan também pode ser apreciado por suas características sensoriais e não apenas pela cafeína. Através do excelente padrão de cultivo, cuidado pós-colheita e da torra, você poderá experimentar diferentes e deliciosos tipos de café."}
             />
 
-            <ContainerFrase frase={"A vida só começa depois do café!"} />
+            <ContainerFrase frase={"A vida só começa depois do café!"} ordem={"2"} />
 
             <ContainerTexto
                 titulo={"CONHEÇA O CAFÉ GOURMET MANHATTAN?"}

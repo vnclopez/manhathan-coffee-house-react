@@ -1,0 +1,31 @@
+.container_frase {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 50vh;
+    background-attachment: fixed;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    padding-top: 16px;
+    /*Tirar depois*/
+}
+
+.imagem_frase1 {
+    background-image: url('../../public/parallax-imagem2.jpg');
+}
+
+.imagem_frase2 {
+    background-image: url('../../public/parallax-imagem3.jpg');
+}
+
+.container_frase h3 {
+    background-color: #604829;
+    color: #fff;
+    font-style: italic;
+    width: 500px;
+    text-align: center;
+    font-size: 28px;
+    font-weight: normal;
+    padding: 10px;
+}
