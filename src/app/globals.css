@@ -10,6 +10,10 @@ p {
     font-family: "Lato", sans-serif;
 }
 
-.fonte-fraunces {
-    font-family: "Fraunces", serif;
+.caixa-marrom {
+    background-color: #604829;
+    color: #fff;
+    width: 500px;
+    text-align: center;
+    padding: 10px;
 }

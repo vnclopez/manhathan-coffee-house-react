@@ -1,0 +1,28 @@
+.secao_contatos {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-image: url('../../public/parallax-imagem4.png');
+    background-attachment: fixed;
+    background-size: cover;
+    background-repeat: no-repeat;
+    gap: 45px;
+}
+
+.secao_contatos h2 {
+    font-size: 24px;
+    font-family: "Oswald", sans-serif;
+}
+
+.secao_contatos iframe {
+    width: 768px;
+    height: 340px;
+    border: none;
+}
+
+.secao_contatos div p {
+    font-family: "Oswald", sans-serif;
+    line-height: 35px;
+}

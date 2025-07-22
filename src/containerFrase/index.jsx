@@ -10,7 +10,7 @@ export default function ContainerFrase(props) {
 
     return (
         <div className={`${estilos.container_frase} ${imagemFrase}`}>
-            <h3 className="fonte-fraunces">{props.frase}</h3>
+            <h3 className="caixa-marrom">{props.frase}</h3>
         </div>
     );
 }

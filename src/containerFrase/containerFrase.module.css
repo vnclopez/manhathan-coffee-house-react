@@ -20,12 +20,8 @@
 }
 
 .container_frase h3 {
-    background-color: #604829;
-    color: #fff;
     font-style: italic;
-    width: 500px;
-    text-align: center;
     font-size: 28px;
     font-weight: normal;
-    padding: 10px;
+    font-family: "Fraunces", serif;
 }
