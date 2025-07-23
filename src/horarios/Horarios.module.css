@@ -1,0 +1,64 @@
+.secao_horarios {
+    height: 85vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 80px;
+    background-image: url('../../public/cafeteria.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    position: relative;
+    color: #fff;
+    font-family: "Oswald", sans-serif;
+}
+
+.secao_horarios h2 {
+    font-size: 18px;
+    text-align: center;
+}
+
+.lista_horarios {
+    list-style-type: none;
+}
+
+.lista_horarios li {
+    width: 768px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.lista_horarios h3 {
+    width: 80px;
+}
+
+.lista_horarios span {
+    color: #acacac;
+    width: 85px;
+    text-align: right;
+}
+
+.lista_horarios li:first-child span {
+    color: #c4a47c;
+}
+
+.linha {
+    background-color: #acacac;
+    height: 1px;
+    width: 70%;
+}
+
+.seta {
+    text-decoration: none;
+    background-color: #c4a47c;
+    position: absolute;
+    bottom: 0px;
+    right: 50px;
+}
+
+.seta img {
+    width: 60px;
+    height: auto;
+}

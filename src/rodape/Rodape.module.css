@@ -1,0 +1,13 @@
+.rodape {
+    padding: 20px 0;
+    background-color: #000;
+    text-align: center;
+}
+
+.rodape p {
+    color: #fff;
+}
+
+.rodape span {
+    color: #c4a47c;
+}

@@ -5,7 +5,7 @@ export default function Rodape() {
         <footer className={estilos.rodape}>
             <p>© Manhattan - Coffee House - Todos os direitos reservados</p>
 
-            <p>Desenvolvido por <span>"nome do aluno"</span></p>
+            <p>Desenvolvido por <span>Vinicius Lucio Lopes</span></p>
         </footer>
     );
 }
