@@ -17,4 +17,5 @@ p {
     width: 500px;
     text-align: center;
     padding: 10px;
+    border-radius: 4px;
 }

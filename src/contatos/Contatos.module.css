@@ -25,4 +25,5 @@
 .secao_contatos div p {
     font-family: "Oswald", sans-serif;
     line-height: 35px;
+    text-shadow: 1px 5px 6px #000000b3;
 }

@@ -13,7 +13,7 @@
     justify-content: space-between;
     align-items: center;
     width: 1024px;
-    padding: 0 13px;
+    padding: 0 12px;
 }
 
 .container_conteudo img {
@@ -23,7 +23,7 @@
 
 .menu_navegacao ul {
     display: flex;
-    gap: 4px;
+    gap: 10px;
     list-style-type: none;
     font-family: "Oswald", sans-serif;    
 }
@@ -31,4 +31,6 @@
 .menu_navegacao a {
     color: #c4a47c;
     font-size: 18px;
+    text-decoration: none;
+    text-shadow: 1px 5px 3px #000;
 }
