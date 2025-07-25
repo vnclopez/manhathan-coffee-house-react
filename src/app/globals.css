@@ -19,3 +19,12 @@ p {
     padding: 10px;
     border-radius: 4px;
 }
+
+
+/* =================================== MEDIA QUERIES =================================== */
+
+@media (max-width: 550px) {
+    .caixa-marrom {
+        width: 90%;
+    }
+}

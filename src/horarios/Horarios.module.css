@@ -63,3 +63,12 @@
     width: 60px;
     height: auto;
 }
+
+/* =================================== MEDIA QUERIES =================================== */
+
+@media (max-width: 800px) {
+
+    .lista_horarios li {
+        width: 90%;
+    }   
+}

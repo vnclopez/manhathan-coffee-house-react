@@ -15,5 +15,18 @@
     font-family: "Fraunces", serif;
     font-size: 80px;
     font-weight: 600;
-    text-align: center;   
+    text-align: center;
+}
+
+/* =================================== MEDIA QUERIES =================================== */
+
+@media (max-width: 800px) {
+
+    .secao_banner {
+        padding: 0 20px;
+    }
+
+    .secao_banner h1 {
+        font-size: 40px;
+    }
 }

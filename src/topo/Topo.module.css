@@ -1,10 +1,10 @@
 .topo {
-    width: 100%;
+    width: 100vw;
     height: 100px;
     background-color: #604829;
     display: flex;
     justify-content: center;
-    position: fixed;    
+    position: fixed;
     z-index: 1;
 }
 
@@ -12,8 +12,8 @@
     display: flex;
     justify-content: space-between;
     align-items: center;
-    width: 1024px;
-    padding: 0 12px;
+    width: 80%;
+    padding: 0 20px;
 }
 
 .container_conteudo img {
@@ -25,7 +25,7 @@
     display: flex;
     gap: 10px;
     list-style-type: none;
-    font-family: "Oswald", sans-serif;    
+    font-family: "Oswald", sans-serif;
 }
 
 .menu_navegacao a {
@@ -33,4 +33,33 @@
     font-size: 18px;
     text-decoration: none;
     text-shadow: 1px 5px 3px #000;
+}
+
+
+/* =================================== MEDIA QUERIES =================================== */
+
+@media (max-width: 420px) {
+
+    .container_conteudo {
+        justify-content: space-around;
+        padding: 0 10px;
+    }
+
+    .container_conteudo img {
+        width: 22vw;
+    }
+
+    .menu_navegacao ul {
+        gap: 8px;
+    }
+
+    .menu_navegacao a {
+        font-size: 16px;
+    }
+}
+
+@media (max-width: 1024px) {
+    .container_conteudo {
+        width: 100%;
+    }
 }
