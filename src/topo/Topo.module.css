@@ -58,6 +58,16 @@
     }
 }
 
+@media (max-height: 450px) {
+    .topo {
+        height: 60px;
+    }
+
+    .container_conteudo img {
+        width: 80px;
+    }
+}
+
 @media (max-width: 1024px) {
     .container_conteudo {
         width: 100%;
