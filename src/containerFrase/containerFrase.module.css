@@ -6,7 +6,7 @@
     background-attachment: fixed;
     background-size: cover;
     background-repeat: no-repeat;
-    background-position: center;   
+    background-position: center;
 }
 
 .imagem_frase1 {
@@ -22,4 +22,27 @@
     font-size: 28px;
     font-weight: normal;
     font-family: "Fraunces", serif;
+}
+
+/* =================================== MEDIA QUERIES =================================== */
+
+@media (min-width: 1700px) {
+    .container_frase h3 {
+        font-size: 34px;
+        width: 600px;
+    }
+}
+
+
+@media (min-height: 880px) {
+    .container_frase {
+        height: 40vh;
+    }
+
+    @media (min-width: 630px) {
+        .container_frase h3 {
+            font-size: 34px;
+            width: 600px;
+        }
+    }
 }

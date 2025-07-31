@@ -21,3 +21,35 @@
     max-width: 1024px;
     padding: 0 20px;
 }
+
+/* =================================== MEDIA QUERIES =================================== */
+
+@media (max-width: 700px) {
+    .container_texto {
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+
+    .container_texto p {
+        text-align: justify;
+    }
+}
+
+@media (max-height: 700px) {
+    .container_texto {
+        padding-top: 60px;
+        padding-bottom: 60px;
+    }
+}
+
+@media (min-width: 1700px) {
+
+    .container_texto p {
+        max-width: 65vw;
+        font-size: 20px;
+    }
+
+    .container_texto h2 {
+        font-size: 22px;
+    }
+}

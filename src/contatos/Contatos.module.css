@@ -31,8 +31,40 @@
 
 /* =================================== MEDIA QUERIES =================================== */
 
-@media (max-width: 800px) {
+@media (max-width: 830px) {
     .secao_contatos iframe {
-        width: 90%;
+        width: 85%;
+    }
+}
+
+@media (min-width: 1500px) {
+    .secao_contatos iframe {
+        width: 50vw;
+    }
+}
+
+@media (max-height: 460px) {
+
+    .secao_contatos iframe {
+        height: 70vh;
+    }
+}
+
+@media (max-height: 700px) {
+
+    .secao_contatos {
+        height: auto;
+        padding: 60px 0;
+    }
+}
+
+@media (min-height: 900px) {
+    .secao_contatos {
+        height: 90vh;
+        gap: 8vh;
+    }
+
+    .secao_contatos iframe {
+        height: 35vh;
     }
 }
