@@ -61,8 +61,7 @@
     @media (min-width: 521px) {
         .secao_banner {
             background-size: contain;
-            height: 40vh;
-            background-color: black;
+            height: 40vh;            
             background-position-y: 75px;
         }
 

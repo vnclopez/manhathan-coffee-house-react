@@ -19,30 +19,37 @@
 
 .container_frase h3 {
     font-style: italic;
-    font-size: 28px;
+    font-size: 34px;
     font-weight: normal;
-    font-family: "Fraunces", serif;
+    font-family: serif;
 }
 
 /* =================================== MEDIA QUERIES =================================== */
 
+@media (max-width: 550px) {
+    .container_frase h3 {
+        font-size: 28px;
+    }
+}
+
 @media (min-width: 1700px) {
     .container_frase h3 {
-        font-size: 34px;
-        width: 600px;
+        font-size: 46px;
+        width: 700px;
     }
 }
 
 
-@media (min-height: 880px) {
+@media (min-height: 760px) {
     .container_frase {
         height: 40vh;
     }
+}
 
-    @media (min-width: 630px) {
-        .container_frase h3 {
-            font-size: 34px;
-            width: 600px;
-        }
+
+@media (orientation: portrait) and (min-height: 1100px) {
+    .container_frase h3 {
+        font-size: 46px;
+        width: 700px;
     }
 }
